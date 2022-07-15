@@ -1,3 +1,7 @@
+![TimecodeKit](General/timecodekit-banner.png)
+
+# TimecodeKit Wiki
+
 ## Documentation
 
 Documentation is a work-in-progress and more will be added in future as time allows.
